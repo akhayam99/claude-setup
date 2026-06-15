@@ -1,0 +1,5 @@
+.DS_Store
+secrets/
+*.token
+.ak-state/
+*.log
